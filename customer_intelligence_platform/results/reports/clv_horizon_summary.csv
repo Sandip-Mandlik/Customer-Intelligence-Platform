@@ -1,0 +1,4 @@
+horizon_days,horizon_months,forecast_end_date,outcomes_matured_as_of_dataset_max,validation_claim_status,bgnbd_gg_total_predicted_clv,bgnbd_gg_avg_predicted_clv,ml_scaled_total_predicted_clv,ml_scaled_avg_predicted_clv
+90,3,2025-12-31,True,VALIDATED,522181.16,465.4,555942.85,495.49
+180,6,2026-03-31,False,FORECAST_ONLY_UNMATURED,1010103.12,900.27,1111885.69,990.99
+365,12,2026-10-02,False,FORECAST_ONLY_UNMATURED,1922072.54,1713.08,2254657.1,2009.5

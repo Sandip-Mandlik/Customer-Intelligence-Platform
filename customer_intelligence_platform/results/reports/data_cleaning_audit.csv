@@ -1,0 +1,24 @@
+dataset,step,rows_affected,detail,data_origin
+churn,drop_missing_customer_id,0,Removed rows without customer_id,SYNTHETIC_SAMPLE
+churn,deduplicate_customer_id,0,Kept first record per customer_id,SYNTHETIC_SAMPLE
+churn,clear_contradictory_churn_date_on_active,3,Cleared churn_date on rows explicitly marked Active and flagged inconsistency,SYNTHETIC_SAMPLE
+churn,flag_churned_missing_churn_date,3,Flagged Churned rows lacking churn_date without fabricating dates,SYNTHETIC_SAMPLE
+churn,final_clean_row_count,2500,Retained from 2500 raw rows,SYNTHETIC_SAMPLE
+transactions,drop_missing_customer_id,8,Dropped transactions with missing customer_id,SYNTHETIC_SAMPLE
+transactions,drop_invalid_transaction_date,6,Dropped transactions with invalid or missing transaction_date,SYNTHETIC_SAMPLE
+transactions,drop_exact_duplicates,12,Removed exact duplicate rows,SYNTHETIC_SAMPLE
+transactions,deduplicate_transaction_id,0,Kept first row per transaction_id,SYNTHETIC_SAMPLE
+transactions,quarantine_orphan_customers,8,Quarantined transactions whose customer_id is absent from churn master,SYNTHETIC_SAMPLE
+transactions,filter_non_positive_quantity,0,Removed rows with quantity <= 0,SYNTHETIC_SAMPLE
+transactions,filter_negative_transaction_amount,0,Removed rows with negative transaction_amount,SYNTHETIC_SAMPLE
+transactions,flag_and_zero_missing_discount,406,Preserved discount_missing_flag and set missing discount to 0.0,SYNTHETIC_SAMPLE
+transactions,quarantine_post_churn_transactions,4,Quarantined transactions dated strictly after verified churn_date,SYNTHETIC_SAMPLE
+transactions,final_clean_row_count,33967,Retained from 34005 raw rows,SYNTHETIC_SAMPLE
+engagement,drop_missing_customer_id,8,Dropped engagement rows missing customer_id,SYNTHETIC_SAMPLE
+engagement,drop_invalid_engagement_date,5,Dropped engagement rows with invalid or missing engagement_date,SYNTHETIC_SAMPLE
+engagement,drop_exact_duplicates,10,Removed exact duplicate engagement rows,SYNTHETIC_SAMPLE
+engagement,deduplicate_customer_engagement_date,0,"Kept first row per (customer_id, engagement_date)",SYNTHETIC_SAMPLE
+engagement,exclude_orphan_customers,8,Excluded engagement rows whose customer_id is absent from churn master,SYNTHETIC_SAMPLE
+engagement,clamp_future_last_login_date,0,Clamped last_login_date exceeding engagement_date,SYNTHETIC_SAMPLE
+engagement,exclude_post_churn_engagement,0,Removed engagement logs dated strictly after verified churn_date,SYNTHETIC_SAMPLE
+engagement,final_clean_row_count,58542,Retained from 58573 raw rows,SYNTHETIC_SAMPLE

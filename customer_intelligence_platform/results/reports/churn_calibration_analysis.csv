@@ -1,0 +1,49 @@
+model,bin_index,mean_predicted_probability,observed_positive_rate
+Logistic Regression,1,0.0572,0.0142
+Logistic Regression,2,0.1269,0.0429
+Logistic Regression,3,0.1895,0.0929
+Logistic Regression,4,0.258,0.1143
+Logistic Regression,5,0.3499,0.15
+Logistic Regression,6,0.4627,0.1
+Logistic Regression,7,0.5982,0.2143
+Logistic Regression,8,0.8368,0.5319
+Decision Tree,1,0.0467,0.0182
+Decision Tree,2,0.0888,0.1222
+Decision Tree,3,0.1328,0.0678
+Decision Tree,4,0.2795,0.1036
+Decision Tree,5,0.3815,0.1566
+Decision Tree,6,0.4413,0.1622
+Decision Tree,7,0.5895,0.1898
+Decision Tree,8,0.8784,0.5338
+Random Forest,1,0.0747,0.0
+Random Forest,2,0.1243,0.05
+Random Forest,3,0.1665,0.0857
+Random Forest,4,0.2147,0.0857
+Random Forest,5,0.2758,0.1429
+Random Forest,6,0.3463,0.1286
+Random Forest,7,0.4577,0.2214
+Random Forest,8,0.7238,0.5461
+Gradient Boosting,1,0.0245,0.0071
+Gradient Boosting,2,0.0352,0.0357
+Gradient Boosting,3,0.0482,0.1071
+Gradient Boosting,4,0.0706,0.1143
+Gradient Boosting,5,0.1015,0.1143
+Gradient Boosting,6,0.1422,0.1857
+Gradient Boosting,7,0.2168,0.1357
+Gradient Boosting,8,0.6261,0.5603
+XGBoost,1,0.0268,0.0071
+XGBoost,2,0.0658,0.05
+XGBoost,3,0.1126,0.0786
+XGBoost,4,0.1705,0.1143
+XGBoost,5,0.2462,0.1286
+XGBoost,6,0.3517,0.1214
+XGBoost,7,0.5024,0.2143
+XGBoost,8,0.822,0.5461
+LightGBM,1,0.0073,0.0284
+LightGBM,2,0.0189,0.0357
+LightGBM,3,0.0376,0.05
+LightGBM,4,0.067,0.1429
+LightGBM,5,0.1198,0.1214
+LightGBM,6,0.2231,0.1
+LightGBM,7,0.3846,0.2143
+LightGBM,8,0.7821,0.5674

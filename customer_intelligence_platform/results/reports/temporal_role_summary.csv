@@ -1,0 +1,4 @@
+cohort_role,num_cohorts,cutoff_span,total_eligible_rows,total_excluded_rows,mean_churn_rate,mean_roc_auc,mean_pr_auc,mean_recall,mean_clv_rmse
+train,6,2024-01-11 to 2025-04-05,5284,9716,0.159,0.805,0.5704,0.6354,480.26
+validation,1,2025-07-04 to 2025-07-04,1084,1416,0.1559,0.8404,0.6324,0.6627,448.93
+eval,1,2025-10-02 to 2025-10-02,1122,1378,0.1578,0.7989,0.5747,0.5932,491.27

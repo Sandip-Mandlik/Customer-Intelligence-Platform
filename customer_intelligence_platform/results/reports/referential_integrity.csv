@@ -1,0 +1,9 @@
+check_name,unique_customer_count,affected_record_count
+Union of unique customers across all datasets,2508,
+Customers present in all three datasets,2400,
+Transaction customer_ids missing from churn dataset,8,8.0
+Engagement customer_ids missing from churn dataset,8,8.0
+Churn customers with zero transaction records,81,81.0
+Churn customers with zero engagement records,19,19.0
+Transaction customers missing from engagement dataset,19,
+Engagement customers missing from transaction dataset,81,

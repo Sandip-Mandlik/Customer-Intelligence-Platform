@@ -1,0 +1,25 @@
+dataset,issue_category,severity,affected_count,description
+transactions,Missing customer_id,HIGH,8,Records lacking customer_id cannot be joined to customer profiles.
+transactions,Exact Duplicate Rows,MEDIUM,12,Fully duplicated records across all columns.
+transactions,Duplicate Key (transaction_id),HIGH,12,Duplicate primary/natural keys detected.
+transactions,Invalid Date (transaction_date),HIGH,6,Non-empty values in 'transaction_date' that failed timestamp parsing.
+engagement,Missing customer_id,HIGH,8,Records lacking customer_id cannot be joined to customer profiles.
+engagement,Exact Duplicate Rows,MEDIUM,10,Fully duplicated records across all columns.
+engagement,"Duplicate Key (customer_id, engagement_date)",HIGH,10,Duplicate primary/natural keys detected.
+engagement,Invalid Date (engagement_date),HIGH,5,Non-empty values in 'engagement_date' that failed timestamp parsing.
+engagement,Invalid Date (last_login_date),INFO,0,Non-empty values in 'last_login_date' that failed timestamp parsing.
+churn,Missing customer_id,INFO,0,Records lacking customer_id cannot be joined to customer profiles.
+churn,Exact Duplicate Rows,INFO,0,Fully duplicated records across all columns.
+churn,Duplicate Key (customer_id),INFO,0,Duplicate primary/natural keys detected.
+churn,Invalid Date (churn_date),INFO,0,Non-empty values in 'churn_date' that failed timestamp parsing.
+churn,Invalid Date (last_active_date),INFO,0,Non-empty values in 'last_active_date' that failed timestamp parsing.
+churn,Invalid Date (customer_start_date),INFO,0,Non-empty values in 'customer_start_date' that failed timestamp parsing.
+transactions,Negative Transaction Amount,INFO,0,Transactions with negative net amount.
+transactions,Non-Positive Quantity,INFO,0,Transactions with quantity <= 0.
+engagement,last_login_date After engagement_date,INFO,0,Potential lookahead anomaly where last_login_date exceeds engagement_date.
+churn,Active Label With Populated churn_date,HIGH,3,Customers marked Active while also having a churn_date.
+churn,Churned Label Missing churn_date,MEDIUM,3,Customers labeled Churned with missing churn_date.
+cross_dataset,Transactions Dated After churn_date,HIGH,11,Transactions recorded strictly after the customer's churn_date.
+cross_dataset,Transactions Dated Before customer_start_date,INFO,0,Transactions occurring prior to recorded customer_start_date.
+cross_dataset,Orphan Customer IDs (Transactions Not in Churn Table),HIGH,8,Distinct customer_id values in transactions absent from churn/customer table.
+cross_dataset,Orphan Customer IDs (Engagement Not in Churn Table),HIGH,8,Distinct customer_id values in engagement absent from churn/customer table.

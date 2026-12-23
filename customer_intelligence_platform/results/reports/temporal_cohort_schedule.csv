@@ -1,0 +1,9 @@
+cohort_name,role,observation_start,cutoff_date,prediction_end,clv_horizon_end,churn_outcome_matured,clv_outcome_matured,eligible_customers,excluded_customers,churn_rate,avg_actual_future_clv
+train_cohort_1,train,2023-07-15,2024-01-11,2024-04-10,2024-04-10,True,True,689,1811,0.1655,400.96
+train_cohort_2,train,2023-10-13,2024-04-10,2024-07-09,2024-07-09,True,True,807,1693,0.1537,439.29
+train_cohort_3,train,2024-01-11,2024-07-09,2024-10-07,2024-10-07,True,True,887,1613,0.1657,443.62
+train_cohort_4,train,2024-04-10,2024-10-07,2025-01-05,2025-01-05,True,True,927,1573,0.1597,537.09
+train_cohort_5,train,2024-07-09,2025-01-05,2025-04-05,2025-04-05,True,True,965,1535,0.1627,441.79
+train_cohort_6,train,2024-10-07,2025-04-05,2025-07-04,2025-07-04,True,True,1009,1491,0.1467,467.69
+validation_cohort,validation,2025-01-05,2025-07-04,2025-10-02,2025-10-02,True,True,1084,1416,0.1559,485.13
+final_eval_cohort,eval,2025-04-05,2025-10-02,2025-12-31,2025-12-31,True,True,1122,1378,0.1578,556.45

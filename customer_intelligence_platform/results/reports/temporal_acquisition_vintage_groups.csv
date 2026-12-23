@@ -1,0 +1,3 @@
+vintage_bucket,acquisition_quarters,customers,actual_churn_rate,recall,precision,f1_score,roc_auc,pr_auc
+Earlier Acquisition Cohorts,"2023Q3, 2023Q4, 2024Q1, 2024Q2",533,0.1463,0.5513,0.4943,0.5212,0.832,0.6145
+Later Acquisition Cohorts,"2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3",589,0.1681,0.6263,0.3605,0.4576,0.773,0.5465

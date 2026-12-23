@@ -1,0 +1,4 @@
+dataset,total_records,unique_customers,unique_transactions,primary_date_column,min_date,max_date,missing_customer_ids,total_missing_cells,exact_duplicate_rows,key_duplicate_rows,invalid_dates_count,numerical_columns_count,categorical_columns_count,numerical_columns,categorical_columns,data_origin
+transactions,34005,2427,33993.0,transaction_date,2023-07-03,2025-12-31,8,624,12,12,6,4,3,"quantity, unit_price, transaction_amount, discount","product_category, payment_method, order_status",SYNTHETIC_SAMPLE
+engagement,58573,2489,,engagement_date,2023-07-14,2025-12-31,8,1066,10,10,5,7,0,"website_visits, app_sessions, email_interactions, support_tickets, support_interactions, marketing_responses, engagement_score",,SYNTHETIC_SAMPLE
+churn,2500,2500,,customer_start_date,2023-07-01,2025-12-20,0,1723,0,0,0,0,2,,"churn_status, subscription_status",SYNTHETIC_SAMPLE

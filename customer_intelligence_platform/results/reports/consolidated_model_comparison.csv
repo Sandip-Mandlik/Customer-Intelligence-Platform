@@ -1,0 +1,15 @@
+task_domain,model_or_segment,primary_metric_name,primary_metric_value,secondary_metrics,timing_or_size,is_selected
+Churn Prediction (Eval),LightGBM,PR-AUC / ROC-AUC,0.6006 / 0.7964,"Acc=0.7469, Prec=0.3431, Rec=0.6610, F1=0.4517, Brier=0.1061","train=2.932s, pred=0.0422s",False
+Churn Prediction (Eval),XGBoost,PR-AUC / ROC-AUC,0.5894 / 0.7945,"Acc=0.7647, Prec=0.3592, Rec=0.6271, F1=0.4568, Brier=0.1267","train=3.323s, pred=0.0439s",False
+Churn Prediction (Eval),Gradient Boosting,PR-AUC / ROC-AUC,0.5774 / 0.7875,"Acc=0.8832, Prec=0.7875, Rec=0.3559, F1=0.4903, Brier=0.0953","train=12.646s, pred=0.0402s",False
+Churn Prediction (Eval),Random Forest,PR-AUC / ROC-AUC,0.5747 / 0.7989,"Acc=0.7986, Prec=0.4054, Rec=0.5932, F1=0.4817, Brier=0.1215","train=4.546s, pred=0.2037s",True
+Churn Prediction (Eval),Logistic Regression,PR-AUC / ROC-AUC,0.5454 / 0.7776,"Acc=0.7914, Prec=0.3874, Rec=0.5537, F1=0.4558, Brier=0.1602","train=0.394s, pred=0.0196s",False
+Churn Prediction (Eval),Decision Tree,PR-AUC / ROC-AUC,0.5364 / 0.7727,"Acc=0.6774, Prec=0.2874, Rec=0.7062, F1=0.4085, Brier=0.1588","train=1.243s, pred=0.0252s",False
+Customer Segmentation (K-Means),k=4 | High Value Customers,Silhouette Score,0.2168,"Avg Value=$2107.68, Churn=3.8%",size=342 (30.5%),True
+Customer Segmentation (K-Means),k=4 | Loyal Customers,Silhouette Score,0.2168,"Avg Value=$582.31, Churn=17.8%",size=561 (50.0%),True
+Customer Segmentation (K-Means),k=4 | Low Engagement Customers,Silhouette Score,0.2168,"Avg Value=$193.53, Churn=32.8%",size=195 (17.4%),True
+Customer Segmentation (K-Means),k=4 | At-Risk Customers,Silhouette Score,0.2168,"Avg Value=$0.00, Churn=0.0%",size=24 (2.1%),True
+CLV Forecasting (90d),Gradient Boosting Regressor,RMSE / MAE / R2,"RMSE=491.51, MAE=312.86, R2=0.4764","Actual=$624,339.66 vs Pred=$555,942.85",VALIDATED_ON_MATURED_OUTCOMES,True
+CLV Forecasting (90d),Ridge Regression,RMSE / MAE / R2,"RMSE=494.84, MAE=318.68, R2=0.4693","Actual=$624,339.66 vs Pred=$553,980.19",VALIDATED_ON_MATURED_OUTCOMES,False
+CLV Forecasting (90d),XGBoost Regressor,RMSE / MAE / R2,"RMSE=496.62, MAE=312.87, R2=0.4655","Actual=$624,339.66 vs Pred=$549,240.88",VALIDATED_ON_MATURED_OUTCOMES,False
+CLV Forecasting (90d),BG/NBD + Gamma-Gamma,RMSE / MAE / R2,"RMSE=570.28, MAE=366.23, R2=0.2952","Actual=$624,339.66 vs Pred=$522,181.16",VALIDATED_ON_MATURED_OUTCOMES,False

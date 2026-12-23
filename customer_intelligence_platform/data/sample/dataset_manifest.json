@@ -1,0 +1,34 @@
+{
+  "is_synthetic": true,
+  "data_origin": "SYNTHETIC_SAMPLE",
+  "warning": "Clearly identified synthetic sample datasets generated for pipeline development and testing.",
+  "config": {
+    "n_customers": 2500,
+    "start_date": "2023-07-01",
+    "end_date": "2025-12-31",
+    "random_seed": 42,
+    "inject_quality_issues": true,
+    "output_dir": "C:\\Users\\asus\\Desktop\\Week 1\\customer_intelligence_platform\\data\\sample"
+  },
+  "row_counts": {
+    "transactions": 34005,
+    "engagement": 58573,
+    "churn_labels": 2500
+  },
+  "injected_quality_issues": {
+    "missing_customer_id_transactions": 8,
+    "missing_customer_id_engagement": 8,
+    "invalid_transaction_dates": 6,
+    "invalid_engagement_dates": 5,
+    "duplicate_transactions_injected": 12,
+    "duplicate_engagement_injected": 10,
+    "orphan_customer_records_per_table": 8,
+    "inconsistent_churn_labels": 6,
+    "post_churn_transactions_injected": 4
+  },
+  "files": {
+    "transactions": "C:\\Users\\asus\\Desktop\\Week 1\\customer_intelligence_platform\\data\\sample\\transactions.csv",
+    "engagement": "C:\\Users\\asus\\Desktop\\Week 1\\customer_intelligence_platform\\data\\sample\\engagement.csv",
+    "churn_labels": "C:\\Users\\asus\\Desktop\\Week 1\\customer_intelligence_platform\\data\\sample\\churn_labels.csv"
+  }
+}

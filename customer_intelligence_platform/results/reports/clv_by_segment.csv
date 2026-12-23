@@ -1,0 +1,5 @@
+segment_label,customer_count,avg_historical_customer_value,avg_predicted_future_clv,avg_total_expected_clv,total_predicted_future_clv,total_expected_clv,avg_actual_future_clv
+High Value Customers,342,6136.73,1079.4,7216.13,369156.2,2467916.27,1190.03
+Loyal Customers,561,1759.25,274.38,2033.63,153926.33,1140866.85,324.08
+Low Engagement Customers,195,428.13,152.99,581.12,29833.18,113318.92,172.9
+At-Risk Customers,24,166.63,126.13,292.76,3027.12,7026.23,76.1

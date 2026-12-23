@@ -1,0 +1,5 @@
+model,mae,rmse,r2,actual_total_future_value,predicted_total_future_value,actual_mean_future_value,predicted_mean_future_value,validation_status,validation_rmse,validation_mae,validation_r2
+Gradient Boosting Regressor,312.86,491.51,0.4764,624339.66,555942.85,556.45,495.49,VALIDATED_ON_MATURED_OUTCOMES,451.73,293.39,0.4643
+Ridge Regression,318.68,494.84,0.4693,624339.66,553980.19,556.45,493.74,VALIDATED_ON_MATURED_OUTCOMES,451.86,294.41,0.464
+XGBoost Regressor,312.87,496.62,0.4655,624339.66,549240.88,556.45,489.52,VALIDATED_ON_MATURED_OUTCOMES,457.08,294.09,0.4515
+BG/NBD + Gamma-Gamma,366.23,570.28,0.2952,624339.66,522181.16,556.45,465.4,VALIDATED_ON_MATURED_OUTCOMES,489.41,318.7,0.3712

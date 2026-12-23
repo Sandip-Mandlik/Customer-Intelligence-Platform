@@ -1,0 +1,5 @@
+cluster_id,segment_label,customer_count,customer_pct,avg_recency_days,avg_frequency,avg_monetary_value,avg_engagement_score,avg_tenure_days,avg_support_ticket_freq,avg_historical_value,total_segment_revenue,observed_churn_rate
+0,High Value Customers,342,30.48,15.19,10.48,2107.68,73.89,496.02,0.18,6136.73,720825.79,0.038
+1,Loyal Customers,561,50.0,36.91,4.93,582.31,48.17,464.09,0.33,1759.25,326677.81,0.178
+3,Low Engagement Customers,195,17.38,64.31,2.18,193.53,37.58,243.45,0.28,428.13,37738.7,0.328
+2,At-Risk Customers,24,2.14,206.17,0.0,0.0,43.05,376.12,0.27,166.63,0.0,0.0

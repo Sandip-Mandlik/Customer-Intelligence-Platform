@@ -1,0 +1,13 @@
+customer_id,transaction_id,transaction_date,product_id,product_category,quantity,unit_price,transaction_amount,discount,payment_method,order_status,quarantine_reason,discount_missing_flag
+CUST_ORPHAN_001,TXN_ORPHAN_001,2025-12-06,SKU_B04,Beauty & Health,1,24.99,22.59,2.4,Credit Card,completed,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_002,TXN_ORPHAN_002,2024-10-15,SKU_E02,Electronics,1,118.73,118.73,0.0,Credit Card,delivered,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_003,TXN_ORPHAN_003,2025-06-24,SKU_H03,Home & Living,1,78.55,78.55,0.0,BNPL,completed,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_004,TXN_ORPHAN_004,2025-08-02,SKU_B01,Beauty & Health,1,40.64,40.64,0.0,Credit Card,completed,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_005,TXN_ORPHAN_005,2025-09-10,SKU_E01,Electronics,1,148.31,148.31,0.0,Debit Card,completed,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_006,TXN_ORPHAN_006,2023-11-23,SKU_H01,Home & Living,2,86.52,173.04,0.0,Debit Card,completed,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_007,TXN_ORPHAN_007,2024-11-15,SKU_E04,Electronics,1,78.09,78.09,0.0,Credit Card,delivered,orphan_customer_id_not_in_churn_master,
+CUST_ORPHAN_008,TXN_ORPHAN_008,2025-08-22,SKU_A04,Apparel,1,229.11,229.11,0.0,Bank Transfer,completed,orphan_customer_id_not_in_churn_master,
+CUST_00001,TXN_POSTCHURN_001,2024-11-09,SKU_E01,Electronics,1,99.0,99.0,0.0,Credit Card,completed,transaction_after_verified_churn_date,False
+CUST_00003,TXN_POSTCHURN_002,2025-12-03,SKU_E01,Electronics,1,99.0,99.0,0.0,Credit Card,completed,transaction_after_verified_churn_date,False
+CUST_00004,TXN_POSTCHURN_003,2025-11-20,SKU_E01,Electronics,1,99.0,99.0,0.0,Credit Card,completed,transaction_after_verified_churn_date,False
+CUST_00006,TXN_POSTCHURN_004,2025-10-09,SKU_E01,Electronics,1,99.0,99.0,0.0,Credit Card,completed,transaction_after_verified_churn_date,False
